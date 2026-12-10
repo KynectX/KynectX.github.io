@@ -12,13 +12,14 @@
   <meta property="og:description" content="We find the people who can send you steady work, start the conversation, and book the meeting on your calendar.">
   <meta property="og:image" content="https://kynectx.com/assets/og-image.png">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="theme-color" content="#05070a">
+  <meta name="theme-color" content="#06101a">
   <link rel="icon" type="image/png" href="/assets/favicon-64.png">
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/css/site.css">
+  <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
 
@@ -30,171 +31,397 @@
     </button>
     <nav class="nav" id="nav">
       <a href="#how-it-works">How it works</a>
+      <a href="#math">The math</a>
       <a href="#results">Results</a>
-      <a class="btn btn-primary btn-sm" href="#book">Book a call</a>
+      <a href="#faq">FAQ</a>
+      <a class="btn btn-primary btn-sm" href="#book">Book a strategy call</a>
     </nav>
   </div>
 </header>
 
 <main>
 
-  <!-- Hero -->
+  <!-- Hero. To add an overview video later, swap .hero-visual for a video player. -->
   <section class="hero">
-    <div class="wrap">
-      <div>
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
         <span class="eyebrow">Referral partnerships, done for you</span>
         <h1>Build referral partners who send you business <span class="grad-text">for years.</span></h1>
         <p class="lede">KynectX finds the people who can send you steady work, starts the conversation, and books the meeting on your calendar. You show up and build the relationship. We handle everything before that.</p>
         <div class="hero-ctas">
-          <a class="btn btn-primary" href="#book">Book a call</a>
-          <a class="btn btn-ghost" href="#how-it-works">See how it works</a>
-        </div>
-        <div class="hero-proof">
-          <strong class="grad-text">750+</strong>
-          <span>referral partnerships built across every industry we serve</span>
+          <a class="btn btn-primary btn-lg" href="#book">Book a strategy call
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a class="btn btn-ghost btn-lg" href="#how-it-works">See how it works</a>
         </div>
       </div>
 
-      <div class="hero-art" aria-hidden="true">
-        <svg viewBox="0 0 520 520">
-          <defs>
-            <linearGradient id="lineGrad" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0" stop-color="#2b8fd6"/>
-              <stop offset="1" stop-color="#8fd9ff"/>
-            </linearGradient>
-            <radialGradient id="coreGlow">
-              <stop offset="0" stop-color="#138edd" stop-opacity="0.45"/>
-              <stop offset="1" stop-color="#138edd" stop-opacity="0"/>
-            </radialGradient>
-            <g id="person">
-              <circle cx="0" cy="-5" r="6" class="node-dot"/>
-              <path d="M-10 12a10 9 0 0 1 20 0z" class="node-dot"/>
-            </g>
-          </defs>
-
-          <circle class="ring" cx="260" cy="260" r="110"/>
-          <circle class="ring" cx="260" cy="260" r="232"/>
-          <circle cx="260" cy="260" r="150" fill="url(#coreGlow)"/>
-
-          <line class="link" x1="294" y1="68" x2="260" y2="260"/>
-          <line class="link" x1="420" y1="202" x2="260" y2="260"/>
-          <line class="link" x1="424" y1="375" x2="260" y2="260"/>
-          <line class="link" x1="230" y1="432" x2="260" y2="260"/>
-          <line class="link" x1="77" y1="327" x2="260" y2="260"/>
-          <line class="link" x1="125" y1="165" x2="260" y2="260"/>
-
-          <line class="pulse" x1="294" y1="68" x2="260" y2="260" style="animation-delay:0s"/>
-          <line class="pulse" x1="420" y1="202" x2="260" y2="260" style="animation-delay:-1.6s"/>
-          <line class="pulse" x1="424" y1="375" x2="260" y2="260" style="animation-delay:-3.1s"/>
-          <line class="pulse" x1="230" y1="432" x2="260" y2="260" style="animation-delay:-0.8s"/>
-          <line class="pulse" x1="77" y1="327" x2="260" y2="260" style="animation-delay:-2.4s"/>
-          <line class="pulse" x1="125" y1="165" x2="260" y2="260" style="animation-delay:-3.8s"/>
-
-          <g transform="translate(294 68)"><circle r="24" class="node"/><use href="#person"/></g>
-          <g transform="translate(420 202)"><circle r="24" class="node"/><use href="#person"/></g>
-          <g transform="translate(424 375)"><circle r="24" class="node"/><use href="#person"/></g>
-          <g transform="translate(230 432)"><circle r="24" class="node"/><use href="#person"/></g>
-          <g transform="translate(77 327)"><circle r="24" class="node"/><use href="#person"/></g>
-          <g transform="translate(125 165)"><circle r="24" class="node"/><use href="#person"/></g>
-
-          <circle cx="260" cy="260" r="62" fill="#0b1018" stroke="#138edd" stroke-width="2"/>
-          <image href="/assets/logo.png" x="214" y="223" width="92" height="74.5"/>
-        </svg>
-        <div class="booked-card">
-          <span class="check"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="cal-card">
+          <div class="cal-head">
+            <div>
+              <span class="cal-kicker">Your calendar</span>
+              <b>Partner meetings</b>
+            </div>
+            <span class="cal-live"><i></i>Booking</span>
+          </div>
+          <ul class="cal-list">
+            <li style="--i:0">
+              <span class="cal-time"><small>Mon</small>10:00</span>
+              <span class="cal-avatar">RE</span>
+              <span class="cal-who"><b>Intro call</b><small>Realtor</small></span>
+              <span class="cal-pill"><em>Pending</em><strong>Booked</strong></span>
+            </li>
+            <li style="--i:1">
+              <span class="cal-time"><small>Tue</small>1:30</span>
+              <span class="cal-avatar">IN</span>
+              <span class="cal-who"><b>Intro call</b><small>Insurance agent</small></span>
+              <span class="cal-pill"><em>Pending</em><strong>Booked</strong></span>
+            </li>
+            <li style="--i:2">
+              <span class="cal-time"><small>Wed</small>9:00</span>
+              <span class="cal-avatar">PM</span>
+              <span class="cal-who"><b>Intro call</b><small>Property manager</small></span>
+              <span class="cal-pill"><em>Pending</em><strong>Booked</strong></span>
+            </li>
+            <li style="--i:3">
+              <span class="cal-time"><small>Thu</small>11:00</span>
+              <span class="cal-avatar">CPA</span>
+              <span class="cal-who"><b>Intro call</b><small>Accountant</small></span>
+              <span class="cal-pill"><em>Pending</em><strong>Booked</strong></span>
+            </li>
+            <li style="--i:4">
+              <span class="cal-time"><small>Fri</small>2:00</span>
+              <span class="cal-avatar">FA</span>
+              <span class="cal-who"><b>Intro call</b><small>Financial advisor</small></span>
+              <span class="cal-pill"><em>Pending</em><strong>Booked</strong></span>
+            </li>
+          </ul>
+        </div>
+        <div class="float-card float-msg">
+          <span class="float-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4z"/></svg></span>
+          <span><b>Message sent</b><small>Written by the KynectX team</small></span>
+        </div>
+        <div class="float-card float-booked">
+          <span class="float-icon ok"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
           <span><b>Meeting booked</b><small>Added to your calendar</small></span>
         </div>
       </div>
     </div>
+
+    <div class="wrap">
+      <div class="stat-strip">
+        <div><b>750+</b><span>referral partnerships built</span></div>
+        <div><b>2 weeks</b><span>typical wait for your first meetings</span></div>
+        <div><b>0</b><span>messages you have to write</span></div>
+        <div><b>15 min</b><span>call to see if it fits your business</span></div>
+      </div>
+    </div>
   </section>
 
-  <!-- Why referrals -->
-  <section class="section section-alt">
+  <!-- Why referral partners -->
+  <section class="section section-light">
     <div class="wrap why-grid">
-      <div class="why-copy">
+      <div class="why-copy reveal">
         <span class="eyebrow">Why referral partners</span>
         <h2>Leads run out. Partners keep sending.</h2>
         <p>Bought leads, ad clicks and cold calls last only as long as you keep paying for them. A referral partner who trusts you sends work next month, and the month after that.</p>
         <p>Most business owners know this. They just don't have the hours to find the right partners and get them on the phone.</p>
       </div>
-      <div class="points">
-        <div class="point">
-          <span class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M5.7 5.7l12.6 12.6"/></svg></span>
-          <div><h3>No bought leads</h3><p>You stop paying for names that got sold to someone else too.</p></div>
+      <div class="compare reveal">
+        <div class="cmp-row cmp-head">
+          <span></span>
+          <span class="cmp-col-bad">Bought leads</span>
+          <span class="cmp-col-good">A referral partner</span>
         </div>
-        <div class="point">
-          <span class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.7 13.3a16 16 0 0 0 3.4 2.6l1.3-1.3a2 2 0 0 1 2.1-.5 13 13 0 0 0 2.8.7 2 2 0 0 1 1.7 2v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 3.1 4.2 2 2 0 0 1 5.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.9.7 2.8a2 2 0 0 1-.5 2.1L9 9.9"/><path d="M22 2L2 22"/></svg></span>
-          <div><h3>No cold calling</h3><p>Every meeting is with someone who already said yes to talking.</p></div>
+        <div class="cmp-row">
+          <span class="cmp-label">Who else gets it</span>
+          <span class="cmp-bad">Often sold to other businesses too</span>
+          <span class="cmp-good">Sent to you, by name</span>
         </div>
-        <div class="point">
-          <span class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 2l4 4-4 4"/><path d="M3 11v-1a4 4 0 0 1 4-4h14"/><path d="M7 22l-4-4 4-4"/><path d="M21 13v1a4 4 0 0 1-4 4H3"/></svg></span>
-          <div><h3>Partnerships that last</h3><p>The partner you meet this month can still be sending you business next year.</p></div>
+        <div class="cmp-row">
+          <span class="cmp-label">How warm it is</span>
+          <span class="cmp-bad">A stranger who filled in a form</span>
+          <span class="cmp-good">Sent by someone they already trust</span>
+        </div>
+        <div class="cmp-row">
+          <span class="cmp-label">Next month</span>
+          <span class="cmp-bad">You pay again for new names</span>
+          <span class="cmp-good">The same partner can send again</span>
+        </div>
+        <div class="cmp-row">
+          <span class="cmp-label">When it stops</span>
+          <span class="cmp-bad">The day you stop paying</span>
+          <span class="cmp-good">When the relationship ends</span>
         </div>
       </div>
     </div>
   </section>
 
   <!-- How it works -->
-  <section class="section" id="how-it-works">
+  <section class="section section-light-alt" id="how-it-works">
     <div class="wrap">
-      <div class="section-head center">
+      <div class="section-head center reveal">
         <span class="eyebrow">How it works</span>
-        <h2>Three steps to a calendar full of partner meetings</h2>
-        <p>Here's what happens between an empty calendar and meetings with partners who want to work with you.</p>
+        <h2>You show up to the meetings. We do the rest.</h2>
+        <p>Here's every step from your first call with us to a calendar full of partner meetings. Each step shows who does the work.</p>
       </div>
-      <div class="steps">
-        <div class="step">
-          <div class="step-num">STEP 01</div>
-          <h3>Profile redesign</h3>
-          <p>We rebuild your LinkedIn profile so the people we reach out to see someone worth meeting.</p>
+
+      <ol class="timeline" id="timeline">
+        <li class="tl-item">
+          <span class="tl-num">1</span>
+          <div class="tl-card reveal">
+            <h3>Book a strategy call</h3>
+            <p>A quick 15-minute chat to see if the system makes sense for your business. No pressure. No fluff. Just a conversation.</p>
+            <span class="tag tag-you">You &middot; 15 minutes</span>
+          </div>
+        </li>
+        <li class="tl-item">
+          <span class="tl-num">2</span>
+          <div class="tl-card reveal">
+            <h3>Tell us who you want to meet</h3>
+            <p>Our onboarding form covers your service, what makes you different, the partners you want in front of, and the areas you want to target.</p>
+            <span class="tag tag-you">You &middot; Onboarding form</span>
+          </div>
+        </li>
+        <li class="tl-item">
+          <span class="tl-num">3</span>
+          <div class="tl-card reveal">
+            <h3>Profile redesign</h3>
+            <p>We rebuild your LinkedIn profile so the people we reach out to see someone worth meeting.</p>
+            <span class="tag tag-us">Done for you</span>
+          </div>
+        </li>
+        <li class="tl-item">
+          <span class="tl-num">4</span>
+          <div class="tl-card reveal">
+            <h3>Targeted partner discovery</h3>
+            <p>We use verified databases to find partners in the areas you want to target, and we only go after the ones actively doing business.</p>
+            <span class="tag tag-us">Done for you</span>
+          </div>
+        </li>
+        <li class="tl-item">
+          <span class="tl-num">5</span>
+          <div class="tl-card reveal">
+            <h3>Outreach, written and sent for you</h3>
+            <p>Our team writes and sends every message. You don't write a thing.</p>
+            <span class="tag tag-us">Done for you</span>
+          </div>
+        </li>
+        <li class="tl-item">
+          <span class="tl-num">6</span>
+          <div class="tl-card reveal">
+            <h3>Meetings land on your calendar</h3>
+            <p>When a partner is interested, the meeting goes straight onto your calendar. First meetings typically land within your first 2 weeks.</p>
+            <span class="tag tag-us">Done for you &middot; Weeks 1 to 2</span>
+          </div>
+        </li>
+        <li class="tl-item">
+          <span class="tl-num">7</span>
+          <div class="tl-card tl-card-you reveal">
+            <h3>Build the relationship</h3>
+            <p>After that, it's your turn. Build the relationship, and a good partner keeps sending business month after month.</p>
+            <span class="tag tag-you">You &middot; Every meeting</span>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Who does what -->
+  <section class="section section-dark split-sec">
+    <div class="wrap">
+      <div class="section-head center reveal">
+        <span class="eyebrow">Who does what</span>
+        <h2>We handle everything before the meeting. <span class="grad-text">You handle the relationship.</span></h2>
+      </div>
+      <div class="split">
+        <div class="split-card split-us reveal">
+          <span class="split-label">What we do</span>
+          <ul class="checks">
+            <li>Rebuild your LinkedIn profile so partners see someone worth meeting</li>
+            <li>Find partners in the areas you want to target, using verified databases</li>
+            <li>Go after only the partners actively doing business</li>
+            <li>Write and send every message</li>
+            <li>Put interested partners straight onto your calendar</li>
+          </ul>
         </div>
-        <div class="step">
-          <div class="step-num">STEP 02</div>
-          <h3>Targeted partner discovery</h3>
-          <p>We use verified databases to find partners in the areas you want to target, and we only go after the ones actively doing business.</p>
-        </div>
-        <div class="step">
-          <div class="step-num">STEP 03</div>
-          <h3>Done-for-you outreach and booked meetings</h3>
-          <p>Our team writes and sends every message. When a partner is interested, the meeting goes straight onto your calendar. You don't write a thing. All you do is show up.</p>
+        <div class="split-card split-you reveal">
+          <span class="split-label">What you do</span>
+          <ol class="you-list">
+            <li><b>Show up</b><span>Every meeting is with someone who already said yes to talking.</span></li>
+            <li><b>Build the relationship</b><span>The partner you meet this month can still be sending you business next year.</span></li>
+          </ol>
         </div>
       </div>
-      <p class="steps-after"><b>After that, it's your turn.</b> Build the relationship, and a good partner keeps sending business month after month.</p>
+    </div>
+  </section>
+
+  <!-- The math -->
+  <section class="section section-light" id="math">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">The math</span>
+        <h2>See what a few good partners are worth.</h2>
+        <p>Put in the numbers for your business and watch what a handful of partners can add up to in a year.</p>
+      </div>
+
+      <div class="calc reveal" id="calc">
+        <div class="calc-inputs">
+          <div class="calc-field">
+            <label for="c-deal">Average value of a closed deal</label>
+            <output id="o-deal" for="c-deal">$3,000</output>
+            <input type="range" id="c-deal" min="500" max="25000" step="250" value="3000">
+            <div class="calc-range"><span>$500</span><span>$25,000</span></div>
+          </div>
+          <div class="calc-field">
+            <label for="c-refs">Referrals each partner sends a year</label>
+            <output id="o-refs" for="c-refs">4</output>
+            <input type="range" id="c-refs" min="1" max="24" step="1" value="4">
+            <div class="calc-range"><span>1</span><span>24</span></div>
+          </div>
+          <div class="calc-field">
+            <label for="c-close">Referrals you close</label>
+            <output id="o-close" for="c-close">50%</output>
+            <input type="range" id="c-close" min="10" max="100" step="5" value="50">
+            <div class="calc-range"><span>10%</span><span>100%</span></div>
+          </div>
+          <div class="calc-field">
+            <label for="c-partners">Active referral partners</label>
+            <output id="o-partners" for="c-partners">5</output>
+            <input type="range" id="c-partners" min="1" max="25" step="1" value="5">
+            <div class="calc-range"><span>1</span><span>25</span></div>
+          </div>
+        </div>
+
+        <div class="calc-result" aria-live="polite">
+          <span class="calc-kicker">Yearly revenue from your partners</span>
+          <strong class="calc-total" id="r-year">$30,000</strong>
+          <div class="calc-dots" id="r-dots" aria-hidden="true"></div>
+          <div class="calc-break">
+            <div><b id="r-refs">20</b><span>referrals a year</span></div>
+            <div><b id="r-deals">10</b><span>closed deals</span></div>
+            <div><b id="r-month">$2,500</b><span>a month</span></div>
+          </div>
+          <div class="calc-years">
+            <span>If those partners keep sending for 3 years</span>
+            <b id="r-3y">$90,000</b>
+          </div>
+        </div>
+      </div>
+      <p class="fine">This calculator is an illustration built only from the numbers you enter. It isn't a forecast or a promise of results. What partners send depends on your market, your follow-up and the relationships you build.</p>
+    </div>
+  </section>
+
+  <!-- Who it's for -->
+  <section class="section section-light-alt">
+    <div class="wrap">
+      <div class="section-head center reveal">
+        <span class="eyebrow">Who this is for</span>
+        <h2>Built for businesses that grow on referrals.</h2>
+      </div>
+      <div class="fit-grid">
+        <div class="fit-card reveal">
+          <span class="fit-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg></span>
+          <h3>You already know referrals close best</h3>
+          <p>Your best clients came from someone's recommendation. You just don't have the hours to find the right partners and get them on the phone.</p>
+        </div>
+        <div class="fit-card reveal">
+          <span class="fit-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M5.7 5.7l12.6 12.6"/></svg></span>
+          <h3>You're done paying for leads</h3>
+          <p>You want to stop paying for names that got sold to someone else too, and stop cold calling people who never asked to hear from you.</p>
+        </div>
+      </div>
+      <div class="chips reveal">
+        <p>If someone talks to your customers before you do, they can be a partner. For example:</p>
+        <ul>
+          <li>Realtors</li>
+          <li>Property managers</li>
+          <li>Insurance agents</li>
+          <li>Accountants</li>
+          <li>Financial advisors</li>
+          <li>Attorneys</li>
+          <li>Builders</li>
+          <li>Local business owners</li>
+        </ul>
+      </div>
     </div>
   </section>
 
   <!-- Results -->
-  <section class="section section-alt" id="results">
+  <section class="section section-dark results" id="results">
     <div class="wrap">
-      <div class="section-head center">
+      <div class="section-head center reveal">
         <span class="eyebrow">Results</span>
         <h2>What our clients say</h2>
       </div>
-      <div class="big-stat">
-        <strong class="grad-text">750+</strong>
+      <div class="big-stat reveal">
+        <strong class="grad-text" data-count="750" data-suffix="+">750+</strong>
         <span>referral partnerships built across every industry we serve</span>
       </div>
       <div class="quotes">
-        <figure class="quote">
+        <figure class="quote reveal">
           <h3>KynectX Delivers…Plain and Simple</h3>
           <blockquote>Three months in and this thing has flat out delivered more than I hoped it would. Connections I never would've had, meetings that actually turned into something, and new business I can point directly back to the platform. If relationships matter in your business and you're not using something like this, you're leaving money on the table.</blockquote>
-          <figcaption><img src="/assets/derek-harjes.jpg" alt="Derek Harjes" width="52" height="52" loading="lazy"><b>Derek Harjes</b></figcaption>
+          <figcaption><img src="/assets/derek-harjes.jpg" alt="Derek Harjes" width="56" height="56" loading="lazy"><b>Derek Harjes</b></figcaption>
         </figure>
-        <figure class="quote">
+        <figure class="quote reveal">
           <h3>Exceeded Every Expectation</h3>
           <blockquote>I've been using KynectX for roughly three months now and it has truly blown away my expectations. I've been able to make connections I likely never would have made otherwise, set up valuable meetings, and ultimately bring in new business. I'd highly recommend it to anyone looking to grow their relationships and uncover new business opportunities.</blockquote>
-          <figcaption><img src="/assets/craig-overton.jpg" alt="Craig Overton" width="52" height="52" loading="lazy"><b>Craig Overton</b></figcaption>
+          <figcaption><img src="/assets/craig-overton.jpg" alt="Craig Overton" width="56" height="56" loading="lazy"><b>Craig Overton</b></figcaption>
         </figure>
-        <figure class="quote">
+        <figure class="quote reveal">
           <h3>Solid ROI, Still Working Deals</h3>
           <blockquote>Nick and his team at KynectX are great at what they do. We saw solid ROI and are still working deals as a result of his efforts. Highly recommend.</blockquote>
-          <figcaption><img src="/assets/marc-arrington.jpg" alt="Marc Arrington" width="52" height="52" loading="lazy"><b>Marc Arrington</b></figcaption>
+          <figcaption><img src="/assets/marc-arrington.jpg" alt="Marc Arrington" width="56" height="56" loading="lazy"><b>Marc Arrington</b></figcaption>
         </figure>
-        <figure class="quote">
+        <figure class="quote reveal">
           <h3>It Was All Just Like Nick Said</h3>
           <blockquote>I started getting realtors and property managers coming through, followed up, set appointments, and got a good number of quality ones on board. I'm staying partners with them. If you haven't tried something like this, you better step in and do it.</blockquote>
-          <figcaption><img src="/assets/tammy-swift.jpg" alt="Tammy Swift" width="52" height="52" loading="lazy"><b>Tammy Swift</b></figcaption>
+          <figcaption><img src="/assets/tammy-swift.jpg" alt="Tammy Swift" width="56" height="56" loading="lazy"><b>Tammy Swift</b></figcaption>
         </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section-light" id="faq">
+    <div class="wrap faq-grid">
+      <div class="section-head reveal">
+        <span class="eyebrow">Common questions</span>
+        <h2>What people ask before they start.</h2>
+        <p>Something else on your mind? Ask us on the call.</p>
+        <a class="btn btn-primary" href="#book">Book a strategy call</a>
+      </div>
+      <div class="faq reveal">
+        <details>
+          <summary>Do I have to write or send any messages?</summary>
+          <p>No. Our team writes and sends every message. When a partner is interested, the meeting goes straight onto your calendar.</p>
+        </details>
+        <details>
+          <summary>How soon will I get my first meeting?</summary>
+          <p>First meetings typically land within your first 2 weeks.</p>
+        </details>
+        <details>
+          <summary>Who will you reach out to for me?</summary>
+          <p>The partners you tell us you want, in the areas you want to target. We find them in verified databases and only go after the ones actively doing business.</p>
+        </details>
+        <details>
+          <summary>Why do you redesign my LinkedIn profile?</summary>
+          <p>The people we reach out to will look at your profile. We rebuild it so they see someone worth meeting.</p>
+        </details>
+        <details>
+          <summary>Is this lead generation?</summary>
+          <p>No. We don't sell leads. We book you meetings with people who can send you business again and again, once you've built the relationship.</p>
+        </details>
+        <details>
+          <summary>Will this work for my business?</summary>
+          <p>If other people already talk to your customers before you do, there are partners to find. The 15-minute call is where we look at your situation and see if the system makes sense for it.</p>
+        </details>
+        <details>
+          <summary>How much does it cost?</summary>
+          <p>We go through pricing on the call, once we know what you're looking for.</p>
+        </details>
       </div>
     </div>
   </section>
@@ -202,7 +429,7 @@
   <!-- Book a call -->
   <section class="book" id="book">
     <div class="wrap">
-      <div class="section-head center">
+      <div class="section-head center reveal">
         <span class="eyebrow">Book a call</span>
         <h2>How many more inconsistent months?</h2>
         <p>Pick a time below. This is a quick 15-minute chat to see if the system makes sense for your situation. No pressure. No fluff. Just a conversation.</p>
@@ -227,7 +454,9 @@
         <h4>Company</h4>
         <ul>
           <li><a href="/#how-it-works">How it works</a></li>
+          <li><a href="/#math">The math</a></li>
           <li><a href="/#results">Results</a></li>
+          <li><a href="/#faq">FAQ</a></li>
           <li><a href="/#book">Book a call</a></li>
         </ul>
       </div>

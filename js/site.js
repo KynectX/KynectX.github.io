@@ -1,6 +1,21 @@
 (function () {
   var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+  /* Arriving from another page with a link like /#book: jump straight to the
+     section once the page has loaded, instead of a long smooth scroll that
+     can stop partway down the page */
+  if (location.hash.length > 1) {
+    var hashTarget = document.getElementById(location.hash.slice(1));
+    if (hashTarget) {
+      window.addEventListener('load', function () {
+        var root = document.documentElement;
+        root.style.scrollBehavior = 'auto';
+        hashTarget.scrollIntoView();
+        root.style.scrollBehavior = '';
+      });
+    }
+  }
+
   /* Mobile menu */
   var toggle = document.querySelector('.nav-toggle');
   var nav = document.getElementById('nav');
